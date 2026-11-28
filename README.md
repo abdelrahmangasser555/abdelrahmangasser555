@@ -103,6 +103,14 @@ I'm **Abdelrahman Gasser**, founder and lead engineer at **[TailoredTech](https:
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
+1. 🎉 Merged PR [#1](https://github.com/abdelrahmangasser555/abdelrahmangasser555/pull/1) in [abdelrahmangasser555/abdelrahmangasser555](https://github.com/abdelrahmangasser555/abdelrahmangasser555)
+2. 💪 Opened PR [#1](https://github.com/abdelrahmangasser555/abdelrahmangasser555/pull/1) in [abdelrahmangasser555/abdelrahmangasser555](https://github.com/abdelrahmangasser555/abdelrahmangasser555)
+3. 🎉 Merged PR [#3](https://github.com/abdelrahmangasser555/Internal-database/pull/3) in [abdelrahmangasser555/Internal-database](https://github.com/abdelrahmangasser555/Internal-database)
+4. 💪 Opened PR [#3](https://github.com/abdelrahmangasser555/Internal-database/pull/3) in [abdelrahmangasser555/Internal-database](https://github.com/abdelrahmangasser555/Internal-database)
+5. 🎉 Merged PR [#2](https://github.com/abdelrahmangasser555/Internal-database/pull/2) in [abdelrahmangasser555/Internal-database](https://github.com/abdelrahmangasser555/Internal-database)
+6. 💪 Opened PR [#2](https://github.com/abdelrahmangasser555/Internal-database/pull/2) in [abdelrahmangasser555/Internal-database](https://github.com/abdelrahmangasser555/Internal-database)
+7. 🎉 Merged PR [#1](https://github.com/abdelrahmangasser555/Internal-database/pull/1) in [abdelrahmangasser555/Internal-database](https://github.com/abdelrahmangasser555/Internal-database)
+8. 💪 Opened PR [#1](https://github.com/abdelrahmangasser555/Internal-database/pull/1) in [abdelrahmangasser555/Internal-database](https://github.com/abdelrahmangasser555/Internal-database)
 <!--END_SECTION:activity-->
 
 ---
