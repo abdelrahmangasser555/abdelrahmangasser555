@@ -103,14 +103,14 @@ I'm **Abdelrahman Gasser**, founder and lead engineer at **[TailoredTech](https:
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#8](https://github.com/abdelrahmangasser555/business-reader/pull/8) in [abdelrahmangasser555/business-reader](https://github.com/abdelrahmangasser555/business-reader)
-2. 💪 Opened PR [#8](https://github.com/abdelrahmangasser555/business-reader/pull/8) in [abdelrahmangasser555/business-reader](https://github.com/abdelrahmangasser555/business-reader)
-3. 🎉 Merged PR [#7](https://github.com/abdelrahmangasser555/business-reader/pull/7) in [abdelrahmangasser555/business-reader](https://github.com/abdelrahmangasser555/business-reader)
-4. 💪 Opened PR [#7](https://github.com/abdelrahmangasser555/business-reader/pull/7) in [abdelrahmangasser555/business-reader](https://github.com/abdelrahmangasser555/business-reader)
-5. 🎉 Merged PR [#6](https://github.com/abdelrahmangasser555/business-reader/pull/6) in [abdelrahmangasser555/business-reader](https://github.com/abdelrahmangasser555/business-reader)
-6. 💪 Opened PR [#6](https://github.com/abdelrahmangasser555/business-reader/pull/6) in [abdelrahmangasser555/business-reader](https://github.com/abdelrahmangasser555/business-reader)
-7. 🎉 Merged PR [#5](https://github.com/abdelrahmangasser555/business-reader/pull/5) in [abdelrahmangasser555/business-reader](https://github.com/abdelrahmangasser555/business-reader)
-8. 💪 Opened PR [#5](https://github.com/abdelrahmangasser555/business-reader/pull/5) in [abdelrahmangasser555/business-reader](https://github.com/abdelrahmangasser555/business-reader)
+1. 🎉 Merged PR [#1](https://github.com/abdelrahmangasser555/track-challenge-tracker/pull/1) in [abdelrahmangasser555/track-challenge-tracker](https://github.com/abdelrahmangasser555/track-challenge-tracker)
+2. 💪 Opened PR [#1](https://github.com/abdelrahmangasser555/track-challenge-tracker/pull/1) in [abdelrahmangasser555/track-challenge-tracker](https://github.com/abdelrahmangasser555/track-challenge-tracker)
+3. 🎉 Merged PR [#8](https://github.com/abdelrahmangasser555/business-reader/pull/8) in [abdelrahmangasser555/business-reader](https://github.com/abdelrahmangasser555/business-reader)
+4. 💪 Opened PR [#8](https://github.com/abdelrahmangasser555/business-reader/pull/8) in [abdelrahmangasser555/business-reader](https://github.com/abdelrahmangasser555/business-reader)
+5. 🎉 Merged PR [#7](https://github.com/abdelrahmangasser555/business-reader/pull/7) in [abdelrahmangasser555/business-reader](https://github.com/abdelrahmangasser555/business-reader)
+6. 💪 Opened PR [#7](https://github.com/abdelrahmangasser555/business-reader/pull/7) in [abdelrahmangasser555/business-reader](https://github.com/abdelrahmangasser555/business-reader)
+7. 🎉 Merged PR [#6](https://github.com/abdelrahmangasser555/business-reader/pull/6) in [abdelrahmangasser555/business-reader](https://github.com/abdelrahmangasser555/business-reader)
+8. 💪 Opened PR [#6](https://github.com/abdelrahmangasser555/business-reader/pull/6) in [abdelrahmangasser555/business-reader](https://github.com/abdelrahmangasser555/business-reader)
 <!--END_SECTION:activity-->
 
 ---
