@@ -103,14 +103,14 @@ I'm **Abdelrahman Gasser**, founder and lead engineer at **[TailoredTech](https:
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/abdelrahmangasser555/openbot/pull/1) in [abdelrahmangasser555/openbot](https://github.com/abdelrahmangasser555/openbot)
-2. 💪 Opened PR [#1](https://github.com/abdelrahmangasser555/openbot/pull/1) in [abdelrahmangasser555/openbot](https://github.com/abdelrahmangasser555/openbot)
-3. 🎉 Merged PR [#11](https://github.com/abdelrahmangasser555/devspace/pull/11) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
-4. ❌ Closed PR [#5](https://github.com/abdelrahmangasser555/devspace/pull/5) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
-5. 🗣 Commented on [#5](https://github.com/abdelrahmangasser555/devspace/pull/5#issuecomment-8077212640) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
-6. ❌ Closed PR [#10](https://github.com/abdelrahmangasser555/devspace/pull/10) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
-7. 🗣 Commented on [#10](https://github.com/abdelrahmangasser555/devspace/pull/10#issuecomment-8077212101) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
-8. 💪 Opened PR [#11](https://github.com/abdelrahmangasser555/devspace/pull/11) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
+1. 💪 Opened PR [#13](https://github.com/abdelrahmangasser555/devspace/pull/13) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
+2. 🎉 Merged PR [#12](https://github.com/abdelrahmangasser555/devspace/pull/12) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
+3. 💪 Opened PR [#12](https://github.com/abdelrahmangasser555/devspace/pull/12) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
+4. 🎉 Merged PR [#1](https://github.com/abdelrahmangasser555/openbot/pull/1) in [abdelrahmangasser555/openbot](https://github.com/abdelrahmangasser555/openbot)
+5. 💪 Opened PR [#1](https://github.com/abdelrahmangasser555/openbot/pull/1) in [abdelrahmangasser555/openbot](https://github.com/abdelrahmangasser555/openbot)
+6. 🎉 Merged PR [#11](https://github.com/abdelrahmangasser555/devspace/pull/11) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
+7. ❌ Closed PR [#5](https://github.com/abdelrahmangasser555/devspace/pull/5) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
+8. 🗣 Commented on [#5](https://github.com/abdelrahmangasser555/devspace/pull/5#issuecomment-8077212640) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
 <!--END_SECTION:activity-->
 
 ---
