@@ -103,14 +103,14 @@ I'm **Abdelrahman Gasser**, founder and lead engineer at **[TailoredTech](https:
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#27](https://github.com/abdelrahmangasser555/devspace/pull/27) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
-2. 🔒 Closed issue [#24](https://github.com/abdelrahmangasser555/devspace/issues/24) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
-3. 🔒 Closed issue [#23](https://github.com/abdelrahmangasser555/devspace/issues/23) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
-4. 🔒 Closed issue [#22](https://github.com/abdelrahmangasser555/devspace/issues/22) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
-5. 🔒 Closed issue [#21](https://github.com/abdelrahmangasser555/devspace/issues/21) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
-6. 🔒 Closed issue [#20](https://github.com/abdelrahmangasser555/devspace/issues/20) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
-7. 🔒 Closed issue [#25](https://github.com/abdelrahmangasser555/devspace/issues/25) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
-8. 🎉 Merged PR [#26](https://github.com/abdelrahmangasser555/devspace/pull/26) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
+1. 🎉 Merged PR [#27](https://github.com/abdelrahmangasser555/devspace/pull/27) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
+2. 💪 Opened PR [#27](https://github.com/abdelrahmangasser555/devspace/pull/27) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
+3. 🔒 Closed issue [#24](https://github.com/abdelrahmangasser555/devspace/issues/24) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
+4. 🔒 Closed issue [#23](https://github.com/abdelrahmangasser555/devspace/issues/23) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
+5. 🔒 Closed issue [#22](https://github.com/abdelrahmangasser555/devspace/issues/22) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
+6. 🔒 Closed issue [#21](https://github.com/abdelrahmangasser555/devspace/issues/21) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
+7. 🔒 Closed issue [#20](https://github.com/abdelrahmangasser555/devspace/issues/20) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
+8. 🔒 Closed issue [#25](https://github.com/abdelrahmangasser555/devspace/issues/25) in [abdelrahmangasser555/devspace](https://github.com/abdelrahmangasser555/devspace)
 <!--END_SECTION:activity-->
 
 ---
